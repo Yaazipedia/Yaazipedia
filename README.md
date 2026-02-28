@@ -138,7 +138,7 @@ B.Tech in Computer Science
 
 ## 📫 Let's Connect
 
-📧 ypassary.masters@gmail.com  
+📧 Email ID: ypassary.masters@gmail.com  
 🌐 Portfolio: https://yaazipedia.github.io/Portfolio/  
 💼 LinkedIn: https://www.linkedin.com/in/yashwipassary/  
 
